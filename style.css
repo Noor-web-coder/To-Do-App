@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.continer{
+    height: 40rem;
+    width: 24rem;
+    background-image: url(images\ \(7\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 2rem;
+    box-shadow: 0 0 .4rem .5rem rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+}
+
+.continer .header{
+    border: 2px solid rgb(191, 191, 191);
+    padding: 1rem;
+    border-radius: 4rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.continer .header h1{
+    color: rgb(224, 224, 224);
+    font-size: 1.5rem;
+}
+
+.continer .header .icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+}
+
+.continer .header .icons div i{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.continer .body_continer .Date p{
+    text-align: center;
+    margin-top: .6rem;
+    color: white;
+}
+.continer .body_continer .daily_progress{
+    border: 2px solid rgb(193, 191, 191);
+    padding: 1.2rem;
+    border-radius: .7rem;
+    margin: 1.3rem 0;
+    background-color: white;
+}
+
+.continer .body_continer .daily_progress .progress{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: .5rem;
+}
+
+.continer .body_continer .daily_progress .progress p{
+    color: black;
+}
+
+.continer .body_continer .daily_progress .progrss_bar{
+    border: 2px solid rgb(159, 158, 158);
+    height: 2.7rem;
+    border-radius: 3rem;
+}
+
+.daily_progress .progrss_bar .progress_fill{
+    height: 100%;
+    width: 0%;
+    background-color: blue;
+    border-radius: 3rem;
+}
+
+.body_continer .input_box{
+    padding: .7rem .5rem;
+    border: 2px solid rgb(234, 233, 233);
+    border-radius: .4rem;
+    margin-bottom: 1rem;
+    background-color: white;
+}
+
+.body_continer .input_box input{
+    background-color: transparent;
+    width: 72%;
+    font-size: 1.3rem;
+    border: none;
+    outline: none;
+    padding-left: .3rem;
+}
+
+.body_continer .input_box  .btn{
+    background-color: rgb(193, 199, 44);
+    margin-left: .4rem;
+    color: rgb(233, 232, 232);
+    padding: .5rem .7rem;
+    font-size: 1.2rem;
+    outline: none;
+    border: none;
+    border-radius: .9rem;
+    cursor: pointer;
+}
+.body_continer .input_box  label span{
+    color: rgb(226, 225, 225);
+    margin-right: .2rem;
+}
+
+.body_continer .tasks_short{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.body_continer .tasks_short h2{
+    color: white;
+}
+.body_continer .tasks_short .short{
+    color: white;
+}
+.body_continer .List li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: .9rem .6rem;
+    border-radius: .4rem;
+    margin: 1rem 0;
+}
+
+.body_continer .List{
+    height: 14rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 1rem;
+}
+
+
+

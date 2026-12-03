@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+     integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+     crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+    
+    <title>To Do APP</title>
+</head>
+<body>
+    <div class="continer">
+        <div class="continer_1">
+        <div class="header">
+        <h1><i class="fa-solid fa-list-check"></i> To-Do List</h1>
+        <div class="icons">
+            <div><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div><i class="fa-solid fa-bell"></i></div>
+        </div>
+        </div>
+        <div class="body_continer">
+            <div class="Date"></div>
+            <div class="daily_progress">
+                <div class="progress">
+                    <p>Daliy Progress</p>
+                    <div class="persontage_task">
+                        <p>0%  -0 of  0 taks</p>
+                    </div>
+                </div>
+                <div class="progrss_bar">
+                    <div class="progress_fill">
+                        
+                    </div>
+                </div>
+            </div>
+            <form id="Form">
+            <div class="input_box">
+                    <input type="text" placeholder="Add a new task..." id="input">
+                    <button class="btn" id="AddBtn"><span>+</span>Add</button>
+                </div>
+            </form>
+
+            <div class="tasks_short">
+                    <h2>Tasks</h2>
+                    <div class="short">sort</div>
+            </div>
+            <ul class="List">
+                
+            </ul>
+        </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
